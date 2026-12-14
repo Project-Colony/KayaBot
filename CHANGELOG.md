@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/Project-Colony/KayaBot/compare/v0.2.3...v0.2.4) (2026-12-12)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 12 updates ([#40](https://github.com/Project-Colony/KayaBot/issues/40)) ([0ab3c41](https://github.com/Project-Colony/KayaBot/commit/0ab3c4193eb585167018c4603db934cdc287e376))
+
 ## [0.2.3](https://github.com/Project-Colony/KayaBot/compare/v0.2.2...v0.2.3) (2026-12-04)
 
 
