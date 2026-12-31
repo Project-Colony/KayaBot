@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.7](https://github.com/Project-Colony/KayaBot/compare/v0.2.6...v0.2.7) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** bump windows-sys from 0.52.0 to 0.59.0 ([#48](https://github.com/Project-Colony/KayaBot/issues/48)) ([afe16c9](https://github.com/Project-Colony/KayaBot/commit/afe16c9e844488be850bd99b05170aa02bb46bb2))
+* **deps:** update the dependencies ([#50](https://github.com/Project-Colony/KayaBot/issues/50)) ([45fbee6](https://github.com/Project-Colony/KayaBot/commit/45fbee62c07be8edcec6310c157c5024612df9d7))
+
 ## [0.2.6](https://github.com/Project-Colony/KayaBot/compare/v0.2.5...v0.2.6) (2026-12-25)
 
 
