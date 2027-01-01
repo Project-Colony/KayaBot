@@ -1841,7 +1841,7 @@ dependencies = [
 
 [[package]]
 name = "kayabot"
-version = "0.2.7"
+version = "0.2.8"
 dependencies = [
  "colony-ui",
  "dirs 7.0.0",

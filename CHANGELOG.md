@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.8](https://github.com/Project-Colony/KayaBot/compare/v0.2.7...v0.2.8) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#57](https://github.com/Project-Colony/KayaBot/issues/57)) ([6f42463](https://github.com/Project-Colony/KayaBot/commit/6f4246376cb37d88d9123fdf5c31fbc053a5bdb2))
+* **deps:** bump the cargo-minor group across 1 directory with 10 updates ([#59](https://github.com/Project-Colony/KayaBot/issues/59)) ([976b1de](https://github.com/Project-Colony/KayaBot/commit/976b1de4b9bedebf64c53621b6fb828be64d55c3))
+* **deps:** bump zbus from 5.19.2 to 5.19.3 ([#54](https://github.com/Project-Colony/KayaBot/issues/54)) ([067bf28](https://github.com/Project-Colony/KayaBot/commit/067bf286138f46bbc878525f7a8b809eb25c9278))
+* **deps:** bump zbus_macros from 5.19.2 to 5.19.3 ([#56](https://github.com/Project-Colony/KayaBot/issues/56)) ([5b77c4a](https://github.com/Project-Colony/KayaBot/commit/5b77c4ad8bede3b116bfeb037063982ca54c7ae7))
+
 ## [0.2.7](https://github.com/Project-Colony/KayaBot/compare/v0.2.6...v0.2.7) (2026-12-31)
 
 
